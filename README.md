@@ -4,6 +4,8 @@
 
 **Генератор вакансий с ИИ и локальный чекер качества — для hh.ru и не только.**
 
+[**▶ Живое демо**](https://ai-vacancy-studio.vercel.app) · работает без ключей, в демо-режиме
+
 [![CI](https://github.com/inkubatrina/ai-vacancy-studio/actions/workflows/ci.yml/badge.svg)](https://github.com/inkubatrina/ai-vacancy-studio/actions/workflows/ci.yml)
 [![Next.js](https://img.shields.io/badge/Next.js-16-000000?logo=nextdotjs&logoColor=white)](https://nextjs.org)
 [![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
